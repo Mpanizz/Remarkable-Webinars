@@ -1,8 +1,8 @@
-# Remarkable Webinars & Co
+# Remarkable Webinars
 
-Una raccolta di webinar, video e contenuti che vale la pena vedere, leggere o ascoltare.
+Una raccolta di webinar che vale la pena fermarsi a studiare.
 
-**Indice:** [Webinar YouTube](#webinar-youtube) · [Newsletter](#newsletter) · [Podcast](#podcast) · [Community](#community)
+**Indice:** [Webinar YouTube](#webinar-youtube) 
 
 ## Webinar YouTube
 
@@ -10,7 +10,7 @@ Una raccolta di webinar, video e contenuti che vale la pena vedere, leggere o as
 
 | Titolo | Autore | Lingua | Perché vederlo |
 |---|---|---|---|
-| [Titolo del video](https://www.youtube.com/) | Nome | IT / EN | Una riga |
+| [HTLM SVG DENEB ]([https://www.youtube.com/](https://www.youtube.com/live/A5utHp2kjD8?si=7rkqf9qWWNLJYsFi))
 
 ### Dati e cultura del dato
 
