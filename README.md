@@ -1,4 +1,4 @@
-# Remarkable Webinars
+# Remarkable Webinars & Co
 
 Una raccolta di webinar, video e contenuti che vale la pena vedere, leggere o ascoltare.
 
