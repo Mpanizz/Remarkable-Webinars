@@ -1,44 +1,5 @@
-# Remarkable Webinars
+# Webinar Power BI
 
-Una raccolta di webinar che vale la pena fermarsi a studiare.
-
-**Indice:** [Webinar YouTube](#webinar-youtube) 
-
-## Webinar YouTube
-
-### Power BI e DAX
-
-| Titolo | Autore | Lingua | Perché vederlo |
-|---|---|---|---|
-| [HTLM SVG DENEB ]([https://www.youtube.com/](https://www.youtube.com/live/A5utHp2kjD8?si=7rkqf9qWWNLJYsFi))
-
-### Dati e cultura del dato
-
-| Titolo | Autore | Lingua | Perché vederlo |
-|---|---|---|---|
-| [Titolo del video](https://www.youtube.com/) | Nome | IT / EN | Una riga |
-
-### Vendite, leadership e produttività
-
-| Titolo | Autore | Lingua | Perché vederlo |
-|---|---|---|---|
-| [Titolo del video](https://www.youtube.com/) | Nome | IT / EN | Una riga |
-
-## Newsletter
-
-| Nome | Autore | Lingua |
+| Titolo | Link | Commento |
 |---|---|---|
-| [La Cultura del Dato](https://stefanogatti.substack.com) | Stefano Gatti | IT |
-| [All About Data](https://allaboutdata.substack.com) | Alberto Danese | IT |
-| [B🤓🤓merang](https://marcopanizzari.substack.com) | Marco Panizzari | IT |
-
-## Podcast
-
-| Nome | Autore | Lingua |
-|---|---|---|
-| Libri per il Successo | Davide Mastrosimone | IT |
-
-## Community
-
-- [SQLBI](https://www.sqlbi.com)
-- Power BI User Group Italy
+| Titolo del webinar | [YouTube](https://www.youtube.com/) | Il tuo commento |
